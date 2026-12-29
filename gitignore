@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# input tables and anything derived from a patient's data
+*.vcf
+*.vcf.gz
+*.bam
+*.bam.bai
+*.cram
+*.xlsx
+*.fa
+*.fa.fai
+*.fasta

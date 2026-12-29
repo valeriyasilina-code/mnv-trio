@@ -1,0 +1,205 @@
+AHNAK2  haplotype 1  codon 1185  ENST00000333244  chr14
+-------------------------------------------------------
+    c.3553T>A          chr14:104951898
+    c.3554C>T          chr14:104951897
+    phase from phased genotype
+
+    reference   TCG       Ser
+    patient     ATG       Met   <- missense
+
+    the annotation reported Thr; Leu for these changes;
+    none of those is the amino acid the patient carries.
+
+    IGV: chr14:104951887-104951908
+
+
+BIRC2  haplotype 1  codon 270  ENST00000227758  chr11
+-----------------------------------------------------
+    c.808G>A           chr11:102350662
+    c.809C>T           chr11:102350663
+    phase from phased genotype
+
+    reference   GCA       Ala
+    patient     ATA       Ile   <- missense
+
+    the annotation reported Thr; Val for these changes;
+    none of those is the amino acid the patient carries.
+
+    IGV: chr11:102350652-102350673
+
+
+FLG  haplotype 1  codon 1906  ENST00000368799  chr1
+---------------------------------------------------
+    c.5716T>G          chr1:152309170
+    c.5718A>G          chr1:152309168
+    phase from phased genotype
+
+    reference   TCA       Ser
+    patient     GCG       Ala   <- missense
+
+    the annotation reported Ala; Ser.
+
+    IGV: chr1:152309158-152309180
+
+
+FMN2  haplotype 0  codon 955  ENST00000319653  chr1
+---------------------------------------------------
+    c.2840C>T          chr1:240207652
+    c.2850A>G          chr1:240207662
+    c.2852_2853insA    chr1:240207664
+    c.2864C>T          chr1:240207676
+    c.2868G>T          chr1:240207680
+    c.2888_2889insAATACCTCCTCCACCCCCTCTACCCGGAGCGGG chr1:240207698
+    phase from phased genotype
+
+    frameshift: the frame shifts by +34; the protein is 1263 residues against 1723 in the reference
+
+    NOTE: 2 substitution(s) on this haplotype sit below the shift, so the amino acid reported for each was read in a frame the patient does not use: c.2864C>T; c.2868G>T.
+
+    IGV: chr1:240207642-240207708
+
+
+FTHL17  haplotype 1  codon 148  ENST00000359202  chrX
+-----------------------------------------------------
+    c.442G>T           chrX:31071512
+    c.443A>T           chrX:31071511
+    phase from phased genotype
+
+    reference   GAG       Glu
+    patient     TTG       Leu   <- missense
+
+    the annotation reported Ter; Val for these changes;
+    none of those is the amino acid the patient carries.
+
+    IGV: chrX:31071501-31071522
+
+
+HNRNPCL1  haplotype 1  codon 212  ENST00000317869  chr1
+-------------------------------------------------------
+    c.635A>G           chr1:12847655
+    c.636G>A           chr1:12847654
+    phase from phased genotype
+
+    reference   GAG       Glu
+    patient     GGA       Gly   <- missense
+
+    the annotation reported Gly; Glu.
+
+    IGV: chr1:12847644-12847665
+
+
+KIR2DL1  haplotype 1  codon 144  ENST00000336077  chr19
+-------------------------------------------------------
+    c.431A>G           chr19:54775225
+    c.432T>C           chr19:54775226
+    phase from phased genotype
+
+    reference   AAT       Asn
+    patient     AGC       Ser   <- missense
+
+    the annotation reported Ser; Asn.
+
+    IGV: chr19:54775215-54775236
+
+
+LAMA2  haplotype 0  codon 362  ENST00000421865  chr6
+----------------------------------------------------
+    c.1084A>T          chr6:129154561
+    c.1085G>T          chr6:129154562
+    phase from phased genotype
+
+    reference   AGA       Arg
+    patient     TTA       Leu   <- missense
+
+    the annotation reported Ter; Ile for these changes;
+    none of those is the amino acid the patient carries.
+
+    IGV: chr6:129154551-129154572
+
+
+LILRB3  haplotype 1  codon 120  ENST00000445347  chr19
+------------------------------------------------------
+    c.358T>G           chr19:54222128
+    c.359T>C           chr19:54222127
+    phase from phased genotype
+
+    reference   TTC       Phe
+    patient     GCC       Ala   <- missense
+
+    the annotation reported Val; Ser for these changes;
+    none of those is the amino acid the patient carries.
+
+    IGV: chr19:54222117-54222138
+
+
+OBSCN  haplotype 0  codon 3252  ENST00000680850  chr1
+-----------------------------------------------------
+    c.9754A>T          chr1:228282202
+    c.9755G>T          chr1:228282203
+    phase from phased genotype
+
+    reference   AGA       Arg
+    patient     TTA       Leu   <- missense
+
+    the annotation reported Ter; Ile for these changes;
+    none of those is the amino acid the patient carries.
+
+    IGV: chr1:228282192-228282213
+
+
+PRKCH  haplotype 1  codon 374  ENST00000332981  chr14
+-----------------------------------------------------
+    c.1120G>A          chr14:61457521
+    c.1122A>C          chr14:61457523
+    phase from phased genotype
+
+    reference   GTA       Val
+    patient     ATC       Ile   <- missense
+
+    the annotation reported Ile; Val.
+
+    IGV: chr14:61457511-61457533
+
+
+PRSS1  haplotype 0  codon 224  ENST00000311737  chr7
+----------------------------------------------------
+    c.671A>G           chr7:142752947
+    c.672C>A           chr7:142752948
+    phase from phased genotype
+
+    reference   AAC       Asn
+    patient     AGA       Arg   <- missense
+
+    the annotation reported Ser; Lys for these changes;
+    none of those is the amino acid the patient carries.
+
+    IGV: chr7:142752937-142752958
+
+
+QARS1  haplotype 1  codon 45  ENST00000306125  chr3
+---------------------------------------------------
+    c.133G>T           chr3:49104456
+    c.135T>A           chr3:49104454
+    phase from phased genotype
+
+    reference   GGT       Gly
+    patient     TGA       Ter   <- stop gained
+
+    the annotation reported Cys; Gly for these changes;
+    none of those is the amino acid the patient carries.
+
+    IGV: chr3:49104444-49104466
+
+
+TMPRSS5  haplotype 0  codon 378  ENST00000299882  chr11
+-------------------------------------------------------
+    c.517del           chr11:113696918
+    c.1134C>T          chr11:113690303
+    phase from phased genotype
+
+    frameshift: the frame shifts by -1; the protein is 218 residues against 458 in the reference
+
+    NOTE: 1 substitution(s) on this haplotype sit below the shift, so the amino acid reported for each was read in a frame the patient does not use: c.1134C>T.
+
+    IGV: chr11:113690293-113696928
+
